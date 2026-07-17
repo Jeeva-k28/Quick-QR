@@ -12,10 +12,10 @@ Add your application screenshots to the `screenshots/` folder to showcase them o
 
 | Light Mode Dashboard | Dark Mode Dashboard |
 | --- | --- |
-| ![Light Mode Dashboard](screenshots/light_mode.png) | ![Dark Mode Dashboard](screenshots/dark_mode.png) |
+| ![Light Mode Dashboard](screenshots/light.png) | ![Dark Mode Dashboard](screenshots/dark.png) |
 
 > [!TIP]
-> **How to add screenshots**: Create a folder named `screenshots` in this repository, save your screenshots as `light_mode.png` and `dark_mode.png` inside it, and commit them. They will automatically render in the table above!
+> **How to add screenshots**: Create a folder named `screenshots` in this repository, save your screenshots as `light.png` and `dark.png` inside it, and commit them. They will automatically render in the table above!
 
 ---
 
