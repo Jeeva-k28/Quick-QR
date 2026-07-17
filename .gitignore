@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build directories (but we keep QuickQR.exe in the root)
+build/
+dist/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User data & settings files
+settings.json
+history.json
+*.corrupt
